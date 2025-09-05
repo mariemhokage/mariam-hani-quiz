@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اختبار: شوكيات الجلد واللافقاريات الحبلية</title>
+  <style>
+    body {font-family: Tahoma, Arial, sans-serif; background: linear-gradient(135deg, #fceabb, #f8b500); margin: 0; padding: 0;}
+    .container {max-width: 900px; margin: auto; padding: 20px;}
+    h1 {text-align: center; color: #2c3e50; background: #ffd54f; padding: 15px; border-radius: 12px;}
+    .info {background: #fff8e1; padding: 15px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+    .question {background: #ffffff; padding: 20px; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.15); border-right: 6px solid #4db6ac; text-align: right; position: relative;}
+    .question h3 {margin-top: 0; color: #1a237e;}
+    .speak-btn {position: absolute; top: 10px; left: 10px; background: #4db6ac; color: white; border: none; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; font-size: 18px;}
+    .options label {display: block; margin-bottom: 8px; background: #f1f8e9; padding: 8px; border-radius: 6px; cursor: pointer;}
+    .options label:hover {background: #dcedc8;}
+    .options input {margin-left: 10px;}
+    .btn {display: block; width: 100%; padding: 14px; margin-top: 20px; background: #ff7043; color: #fff; border: none; border-radius: 10px; cursor: pointer; font-size: 18px; font-weight: bold;}
+    .btn:hover {background: #f4511e;}
+    .result {margin-top: 20px; padding: 20px; border-radius: 12px; background: #fff3e0; box-shadow: 0 4px 12px rgba(0,0,0,0.2);}
+    .correct {color: green; font-weight: bold;}
+    .incorrect {color: red; font-weight: bold;}
+    .progress {height: 20px; background: #ddd; border-radius: 10px; overflow: hidden; margin-bottom: 15px;}
+    .progress-bar {height: 100%; width: 0; background: #66bb6a; text-align: center; color: white; font-size: 14px; line-height: 20px;}
+    footer {text-align: center; margin-top: 30px; font-size: 12px; color: #555;}
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>اختبار: شوكيات الجلد واللافقاريات الحبلية</h1>
+
+  <div class="info">
+    <p>شوكيات الجلد: حيوانات بحرية ذات هيكل داخلي كلسي، تناظر شعاعي عند البلوغ، وجهاز وعائي مائي يساعد في الحركة والتغذية.</p>
+    <p>اللافقاريات الحبلية: مثل السهيم والكيسيات، تظهر الصفات الأساسية للحبليات مثل الحبل الظهري، الحبل العصبي الظهري، والشقوق البلعومية.</p>
+  </div>
+
+  <form id="quizForm">
+    <!-- الأسئلة 1-10 -->
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>1) ما نوع التناظر الذي تمتلكه شوكيات الجلد البالغة؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q1" value="أ"> أ) جانبي</label>
+        <label><input type="radio" name="q1" value="ب"> ب) شعاعي</label>
+        <label><input type="radio" name="q1" value="ج"> ج) غير متماثل</label>
+        <label><input type="radio" name="q1" value="د"> د) لولبي</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ج">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>2) ما المادة التي يتكون منها الهيكل الداخلي لشوكيات الجلد؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q2" value="أ"> أ) الكيتين</label>
+        <label><input type="radio" name="q2" value="ب"> ب) السيليكا</label>
+        <label><input type="radio" name="q2" value="ج"> ج) كربونات الكالسيوم</label>
+        <label><input type="radio" name="q2" value="د"> د) الفوسفات</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>3) ما الوظيفة الأساسية للجهاز الوعائي المائي في شوكيات الجلد؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q3" value="أ"> أ) التكاثر</label>
+        <label><input type="radio" name="q3" value="ب"> ب) الحركة والتغذية</label>
+        <label><input type="radio" name="q3" value="ج"> ج) إنتاج الهرمونات</label>
+        <label><input type="radio" name="q3" value="د"> د) نقل الدم</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>4) ما اسم الفتحة التي يدخل منها الماء إلى الجهاز الوعائي المائي؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q4" value="أ"> أ) الفم</label>
+        <label><input type="radio" name="q4" value="ب"> ب) المصفاة (Madreporite)</label>
+        <label><input type="radio" name="q4" value="ج"> ج) المريء</label>
+        <label><input type="radio" name="q4" value="د"> د) الخياشيم الجلدية</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>5) ما التركيب الذي يستخدمه قنفذ البحر لكشط الطحالب؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q5" value="أ"> أ) الأقدام الأنبوبية</label>
+        <label><input type="radio" name="q5" value="ب"> ب) مصباح أرسطو</label>
+        <label><input type="radio" name="q5" value="ج"> ج) الخياشيم الجلدية</label>
+        <label><input type="radio" name="q5" value="د"> د) الشجر التنفسي</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>6) أي الطوائف التالية تنتمي إليها نجوم البحر؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q6" value="أ"> أ) القنفذيات (Echinoidea)</label>
+        <label><input type="radio" name="q6" value="ب"> ب) النجميات (Asteroidea)</label>
+        <label><input type="radio" name="q6" value="ج"> ج) القنائيات (Holothuroidea)</label>
+        <label><input type="radio" name="q6" value="د"> د) اللؤلئيات (Crinoidea)</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>7) كيف يتم الإخصاب غالبًا في شوكيات الجلد؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q7" value="أ"> أ) داخلي</label>
+        <label><input type="radio" name="q7" value="ب"> ب) خارجي</label>
+        <label><input type="radio" name="q7" value="ج"> ج) تبرعم</label>
+        <label><input type="radio" name="q7" value="د"> د) انقسام ثنائي</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ج">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>8) أي مما يلي ليس من خصائص شوكيات الجلد؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q8" value="أ"> أ) القدرة على التجدد</label>
+        <label><input type="radio" name="q8" value="ب"> ب) وجود جهاز وعائي مائي</label>
+        <label><input type="radio" name="q8" value="ج"> ج) جهاز عصبي متطور مع دماغ</label>
+        <label><input type="radio" name="q8" value="د"> د) الهيكل الداخلي الكلسي</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="ب">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>9) أي من التالي يُعتبر من اللافقاريات الحبلية؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q9" value="أ"> أ) نجم البحر</label>
+        <label><input type="radio" name="q9" value="ب"> ب) السهيم</label>
+        <label><input type="radio" name="q9" value="ج"> ج) قنديل البحر</label>
+        <label><input type="radio" name="q9" value="د"> د) الأخطبوط</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="أ">
+      <button type="button" class="speak-btn" onclick="speakQuestion(this)">🔊</button>
+      <h3>10) أي صفة لا بد أن تظهر في اللافقاريات الحبلية؟</h3>
+      <div class="options">
+        <label><input type="radio" name="q10" value="أ"> أ) الحبل العصبي الظهري الأنبوبي</label>
+        <label><input type="radio" name="q10" value="ب"> ب) الهيكل الكلسي الداخلي</label>
+        <label><input type="radio" name="q10" value="ج"> ج) التناظر الشعاعي</label>
+        <label><input type="radio" name="q10" value="د"> د) الدماغ المتطور</label>
+      </div>
+    </div>
+
+    <button type="button" class="btn" onclick="showResult()">عرض النتيجة</button>
+  </form>
+
+  <div id="result" class="result"></div>
+
+  <footer>
+    تم تصميم هذا الموقع بواسطة الطالبة: مريم هاني محمد فرغلي
+  </footer>
+</div>
+
+<script>
+let voices = [];
+function loadVoices(){
+  voices = speechSynthesis.getVoices();
+}
+speechSynthesis.onvoiceschanged = loadVoices;
+
+function speakQuestion(btn){
+  let q = btn.parentElement;
+  let text = q.querySelector('h3').innerText + " ";
+  q.querySelectorAll('label').forEach(label => {
+    text += label.innerText + " ";
+  });
+
+  let utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = "ar-SA";
+  let arabicVoice = voices.find(v => v.lang.startsWith("ar"));
+  if(arabicVoice) utterance.voice = arabicVoice;
+  speechSynthesis.speak(utterance);
+}
+
+function showResult(){
+  const questions = document.querySelectorAll('.question');
+  let correctCount = 0;
+  let output = `<h3>نتيجة الاختبار</h3>`;
+  questions.forEach((q, index) => {
+    const correct = q.getAttribute('data-answer');
+    const selected = q.querySelector('input[type=radio]:checked');
+    if(selected){
+      if(selected.value === correct){
+        correctCount++;
+        output += `<p class='correct'>✔ السؤال ${index+1}: صحيح</p>`;
+      } else {
+        output += `<p class='incorrect'>✘ السؤال ${index+1}: خطأ. الإجابة الصحيحة هي (${correct})</p>`;
+      }
+    } else {
+      output += `<p class='incorrect'>✘ السؤال ${index+1}: لم يتم اختيار إجابة. الصحيحة هي (${correct})</p>`;
+    }
+  });
+  let percent = Math.round((correctCount / questions.length) * 100);
+  output = `<div class='progress'><div class='progress-bar' style='width:${percent}%;'>${percent}%</div></div>` +
+           `<h2 style='color:#2e7d32;'>درجتك: ${correctCount} من ${questions.length}</h2>` + output;
+  document.getElementById('result').innerHTML = output;
+
+  let utterance = new SpeechSynthesisUtterance(`لقد أنهيت الاختبار. درجتك ${correctCount} من ${questions.length}`);
+  utterance.lang = "ar-SA";
+  let arabicVoice = voices.find(v => v.lang.startsWith("ar"));
+  if(arabicVoice) utterance.voice = arabicVoice;
+  speechSynthesis.speak(utterance);
+}
+</script>
+</body>
+</html>
